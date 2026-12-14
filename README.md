@@ -1,1 +1,1 @@
-https://github.com/iannsgirdye/ono-tebe-nado-ad
+https://github.com/Yarpurahin/ono-tebe-nado-ad
